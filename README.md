@@ -1,14 +1,27 @@
-# smartlog
+# Smartlog
 
-Cursor team plugin for the Smartlog MCP.
+Connect Cursor to your Smartlog environment.
 
-The server URL is `https://api.${INTEGRATOR}.production.app.smartlog.com/mcp`. After install, set `INTEGRATOR` under Plugins → Configure. The first connection opens a browser login.
+[www.smartlog.com](https://www.smartlog.com)
 
-## Team marketplace
+The server address is `https://api.<integrator>.production.app.smartlog.com/mcp`. After you install the plugin, set **Integrator** to your environment name, for example `smartlog` or `abn-cleanroom-tech`. The first connection opens a browser window so you can sign in.
+
+## For your team
+
+A team admin adds the plugin once:
 
 1. Open [cursor.com/dashboard/plugins](https://cursor.com/dashboard/plugins).
-2. Team Marketplaces → Default → Add to Marketplace.
+2. Open **Team Marketplaces**, then **Default**, then **Add to Marketplace**.
 3. Paste `https://github.com/smartlog-gmp/smartlog-cursor-plugin` and save.
-4. Set the plugin to Default Off.
+4. Leave the plugin on **Default Off**, so each person chooses whether to install it.
 
-The repo is a marketplace with one plugin, `plugins/smartlog`. Teammates install it from Customize. This repo is public, so the marketplace import does not need a private GitHub App grant. After a push, open the marketplace and click Refresh. If the plugin list stays empty, remove the marketplace entry and add the repo URL again.
+This repository is public. Cursor does not need a private GitHub grant to read it.
+
+## Install
+
+1. Open **Customize** in Cursor.
+2. Find **Smartlog** under the team marketplace and install it.
+3. Open **Plugins → Configure** and set **Integrator**.
+4. Start a chat that uses the plugin. Sign in when the browser opens.
+
+If the plugin is already installed and an update does not appear, open the marketplace and refresh it. If the list stays empty, remove the marketplace entry and add the repository URL again.

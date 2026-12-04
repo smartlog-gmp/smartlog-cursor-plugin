@@ -4,14 +4,14 @@
     "name": "Smartlog"
   },
   "metadata": {
-    "description": "Smartlog MCP plugins",
+    "description": "Smartlog plugins for Cursor",
     "pluginRoot": "plugins"
   },
   "plugins": [
     {
       "name": "smartlog",
       "source": "smartlog",
-      "description": "Smartlog MCP for one integrator realm"
+      "description": "Connect Cursor to your Smartlog environment."
     }
   ]
 }
