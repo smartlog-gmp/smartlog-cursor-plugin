@@ -2,7 +2,7 @@
 
 Cursor team plugin for the Smartlog MCP.
 
-The server URL is `https://api.${INTEGRATOR}.${ENVIRONMENT}.app.smartlog.coffee/mcp`. After install, set `INTEGRATOR` under Plugins → Configure. `ENVIRONMENT` defaults to `acceptance`.
+The server URL is `https://api.${INTEGRATOR}.production.app.smartlog.coffee/mcp`. After install, set `INTEGRATOR` under Plugins → Configure.
 
 The OAuth client id is `mcp`. There is no client secret. The first connection opens a browser login against that integrator's Keycloak realm.
 
