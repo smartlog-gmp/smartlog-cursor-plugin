@@ -13,7 +13,7 @@ The OAuth client id is `mcp`. There is no client secret. The first connection op
 3. Paste `https://github.com/smartlog-gmp/smartlog-cursor-plugin` and save.
 4. Set the plugin to Default Off.
 
-Teammates install it from Customize. The Cursor GitHub App needs access to this private repo. Under Marketplace Settings, turn on Serve from a synced copy if teammates should not need GitHub access.
+Teammates install it from Customize. This repo is public, so the marketplace import does not need a private GitHub App grant.
 
 ## Keycloak
 
