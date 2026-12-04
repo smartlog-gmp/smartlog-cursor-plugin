@@ -13,7 +13,7 @@ The OAuth client id is `mcp`. There is no client secret. The first connection op
 3. Paste `https://github.com/smartlog-gmp/smartlog-cursor-plugin` and save.
 4. Set the plugin to Default Off.
 
-Teammates install it from Customize. This repo is public, so the marketplace import does not need a private GitHub App grant.
+The repo is a marketplace with one plugin, `plugins/smartlog`. Teammates install it from Customize. This repo is public, so the marketplace import does not need a private GitHub App grant. After a push, open the marketplace and click Refresh. If the plugin list stays empty, remove the marketplace entry and add the repo URL again.
 
 ## Keycloak
 

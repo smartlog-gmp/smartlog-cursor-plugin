@@ -1,0 +1,17 @@
+{
+  "name": "smartlog",
+  "owner": {
+    "name": "Smartlog"
+  },
+  "metadata": {
+    "description": "Smartlog MCP plugins",
+    "pluginRoot": "plugins"
+  },
+  "plugins": [
+    {
+      "name": "smartlog",
+      "source": "smartlog",
+      "description": "Smartlog MCP for one integrator realm"
+    }
+  ]
+}
