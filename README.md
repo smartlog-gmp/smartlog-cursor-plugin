@@ -2,9 +2,7 @@
 
 Cursor team plugin for the Smartlog MCP.
 
-The server URL is `https://api.${INTEGRATOR}.production.app.smartlog.com/mcp`. After install, set `INTEGRATOR` under Plugins → Configure.
-
-The OAuth client id is `mcp`. There is no client secret. The first connection opens a browser login against that integrator's Keycloak realm.
+The server URL is `https://api.${INTEGRATOR}.production.app.smartlog.com/mcp`. After install, set `INTEGRATOR` under Plugins → Configure. The first connection opens a browser login.
 
 ## Team marketplace
 
@@ -14,14 +12,3 @@ The OAuth client id is `mcp`. There is no client secret. The first connection op
 4. Set the plugin to Default Off.
 
 The repo is a marketplace with one plugin, `plugins/smartlog`. Teammates install it from Customize. This repo is public, so the marketplace import does not need a private GitHub App grant. After a push, open the marketplace and click Refresh. If the plugin list stays empty, remove the marketplace entry and add the repo URL again.
-
-## Keycloak
-
-Each realm needs a public client named `mcp`:
-
-- Standard flow on, client authentication off
-- Optional client scope `offline_access`
-- Valid redirect URIs:
-  - `http://localhost:8787/callback`
-  - `cursor://anysphere.cursor-mcp/oauth/callback`
-  - `http://127.0.0.1:*`
