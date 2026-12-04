@@ -1,0 +1,25 @@
+{
+  "name": "smartlog",
+  "version": "1.0.0",
+  "description": "Smartlog MCP for one integrator realm",
+  "author": { "name": "Smartlog" },
+  "license": "UNLICENSED",
+  "keywords": ["smartlog", "mcp"],
+  "variables": {
+    "type": "object",
+    "properties": {
+      "INTEGRATOR": {
+        "type": "string",
+        "title": "Integrator",
+        "description": "Keycloak realm and API hostname label, for example smartlog or abn-cleanroom-tech"
+      },
+      "ENVIRONMENT": {
+        "type": "string",
+        "title": "Environment",
+        "enum": ["acceptance"],
+        "default": "acceptance"
+      }
+    },
+    "required": ["INTEGRATOR"]
+  }
+}

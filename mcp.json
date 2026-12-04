@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "smartlog": {
+      "url": "https://api.${INTEGRATOR}.${ENVIRONMENT}.app.smartlog.coffee/mcp",
+      "auth": {
+        "CLIENT_ID": "mcp",
+        "scopes": ["openid", "profile", "email", "offline_access"]
+      }
+    }
+  }
+}
